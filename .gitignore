@@ -1,0 +1,6 @@
+# Simulation executables
+simulation/branch_sim
+
+# Generated waveform files
+waveforms/*.vcd
+
